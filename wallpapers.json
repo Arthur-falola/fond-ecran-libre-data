@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T05:47:53Z",
+  "updated": "2026-11-29T05:52:00Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -2349,6 +2349,186 @@
       "description": "Un prisme de verre décomposant un rayon de lumière blanche en un arc-en-ciel éclatant sur fond sombre. Un fond d'écran gratuit pour téléphone, élégant et coloré.",
       "image": "prisme-lumiere-arc-en-ciel.webp",
       "date_ajout": "2026-11-28",
+      "telechargements": 0
+    },
+    {
+      "id": 130,
+      "titre": "Girafes dans la savane dorée au lever du soleil",
+      "categorie": "animaux",
+      "tags": [
+        "girafes",
+        "savane",
+        "lever-de-soleil",
+        "afrique",
+        "acacia",
+        "doré",
+        "animal"
+      ],
+      "description": "Deux girafes dans la savane dorée au lever du soleil, acacia et lumière chaude sur la plaine africaine. Un fond d'écran gratuit pour téléphone, sauvage et lumineux.",
+      "image": "girafes-savane-lever-soleil.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 131,
+      "titre": "Moulin à vent hollandais au bord d'un canal au crépuscule",
+      "categorie": "paysages",
+      "tags": [
+        "moulin",
+        "hollande",
+        "canal",
+        "crépuscule",
+        "tulipes",
+        "paysage",
+        "reflet"
+      ],
+      "description": "Un moulin à vent hollandais au bord d'un canal calme au crépuscule, ciel rose reflété et tulipes au premier plan. Un fond d'écran gratuit pour téléphone, paisible et coloré.",
+      "image": "moulin-vent-hollandais-canal.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 132,
+      "titre": "Cristal d'améthyste violette en macro, reflets lumineux",
+      "categorie": "abstrait",
+      "tags": [
+        "améthyste",
+        "cristal",
+        "violet",
+        "macro",
+        "minéral",
+        "lumière",
+        "abstrait"
+      ],
+      "description": "Un cristal d'améthyste violette en macro, facettes scintillantes et réfractions de lumière sur fond sombre. Un fond d'écran gratuit pour téléphone, précieux et hypnotique.",
+      "image": "cristal-amethyste-violette-macro.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 133,
+      "titre": "Rue ancienne de Kyoto, pagode et érables rouges au matin",
+      "categorie": "ville",
+      "tags": [
+        "kyoto",
+        "pagode",
+        "érables",
+        "japon",
+        "rue",
+        "matin",
+        "ville"
+      ],
+      "description": "Une rue ancienne de Kyoto avec pagode à cinq étages et érables rouges dans la lumière du matin, maisons de bois traditionnelles. Un fond d'écran gratuit pour téléphone, japonais et serein.",
+      "image": "rue-kyoto-pagode-erables.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 134,
+      "titre": "Tunnel de vague turquoise transparente vu de l'intérieur",
+      "categorie": "eau",
+      "tags": [
+        "vague",
+        "turquoise",
+        "océan",
+        "tunnel",
+        "eau",
+        "mer",
+        "soleil"
+      ],
+      "description": "L'intérieur d'un tunnel de vague turquoise transparente, soleil traversant l'eau claire de l'océan. Un fond d'écran gratuit pour téléphone, immersif et rafraîchissant.",
+      "image": "tunnel-vague-turquoise-interieur.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 135,
+      "titre": "Champ de blé doré sous un ciel d'orage dramatique",
+      "categorie": "paysages",
+      "tags": [
+        "blé",
+        "champ",
+        "orage",
+        "doré",
+        "ciel",
+        "dramatique",
+        "paysage"
+      ],
+      "description": "Un champ de blé doré sous un ciel d'orage dramatique, un rayon de soleil perçant les nuages sombres. Un fond d'écran gratuit pour téléphone, puissant et lumineux.",
+      "image": "champ-ble-dore-ciel-orage.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 136,
+      "titre": "Cheval blanc galopant sur une plage au lever du soleil",
+      "categorie": "animaux",
+      "tags": [
+        "cheval",
+        "blanc",
+        "plage",
+        "galop",
+        "lever-de-soleil",
+        "mer",
+        "animal"
+      ],
+      "description": "Un cheval blanc galopant sur une plage de sable au lever du soleil, éclaboussures et lumière dorée. Un fond d'écran gratuit pour téléphone, libre et majestueux.",
+      "image": "cheval-blanc-gallop-plage-lever-soleil.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 137,
+      "titre": "Lune croissante et Vénus dans un ciel crépusculaire violet",
+      "categorie": "ciel",
+      "tags": [
+        "lune",
+        "vénus",
+        "crépuscule",
+        "violet",
+        "ciel",
+        "étoiles",
+        "nuit"
+      ],
+      "description": "La lune croissante et Vénus dans un ciel crépusculaire violet au-dessus de collines en silhouette, premières étoiles. Un fond d'écran gratuit pour téléphone, poétique et apaisant.",
+      "image": "lune-croissante-venus-crepuscule.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 138,
+      "titre": "Serre tropicale lumineuse aux plantes luxuriantes",
+      "categorie": "nature",
+      "tags": [
+        "serre",
+        "tropicale",
+        "plantes",
+        "monstera",
+        "fougère",
+        "lumière",
+        "nature"
+      ],
+      "description": "Une serre tropicale lumineuse aux plantes luxuriantes, monsteras et fougères sous une lumière douce filtrée par le verre. Un fond d'écran gratuit pour téléphone, vert et apaisant.",
+      "image": "serre-tropicale-plantes-lumiere.webp",
+      "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 139,
+      "titre": "Façade blanche minimaliste aux ombres géométriques",
+      "categorie": "minimaliste",
+      "tags": [
+        "façade",
+        "blanc",
+        "minimaliste",
+        "ombres",
+        "géométrie",
+        "architecture",
+        "lumière"
+      ],
+      "description": "Une façade blanche minimaliste aux ombres géométriques nettes sous un soleil éclatant, lignes épurées. Un fond d'écran gratuit pour téléphone, graphique et lumineux.",
+      "image": "facade-blanche-minimaliste-ombres.webp",
+      "date_ajout": "2026-11-29",
       "telechargements": 0
     }
   ]
