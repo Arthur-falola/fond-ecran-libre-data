@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T05:52:00Z",
+  "updated": "2026-11-30T05:41:59Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -2529,6 +2529,186 @@
       "description": "Une façade blanche minimaliste aux ombres géométriques nettes sous un soleil éclatant, lignes épurées. Un fond d'écran gratuit pour téléphone, graphique et lumineux.",
       "image": "facade-blanche-minimaliste-ombres.webp",
       "date_ajout": "2026-11-29",
+      "telechargements": 0
+    },
+    {
+      "id": 140,
+      "titre": "Phare blanc et rouge sur falaise rocheuse au crépuscule",
+      "categorie": "paysages",
+      "tags": [
+        "phare",
+        "falaise",
+        "crépuscule",
+        "océan",
+        "côte",
+        "lumière",
+        "paysage"
+      ],
+      "description": "Un phare blanc et rouge sur une falaise rocheuse au crépuscule, vagues de l'océan et ciel violet et orange. Un fond d'écran gratuit pour téléphone, majestueux et apaisant.",
+      "image": "phare-falaise-crepuscule.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 141,
+      "titre": "Ours polaire marchant sur la banquise arctique",
+      "categorie": "animaux",
+      "tags": [
+        "ours-polaire",
+        "banquise",
+        "arctique",
+        "neige",
+        "glace",
+        "animal",
+        "hiver"
+      ],
+      "description": "Un ours polaire marchant sur la banquise arctique, fourrure blanche et glace bleutée sous une lumière pâle. Un fond d'écran gratuit pour téléphone, sauvage et majestueux.",
+      "image": "ours-polaire-banquise.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 142,
+      "titre": "Requin-baleine nageant dans l'eau bleue profonde",
+      "categorie": "eau",
+      "tags": [
+        "requin-baleine",
+        "océan",
+        "bleu",
+        "sous-marin",
+        "poisson",
+        "eau",
+        "profondeur"
+      ],
+      "description": "Un requin-baleine tacheté nageant dans l'eau bleue profonde, rayons de soleil filtrant depuis la surface. Un fond d'écran gratuit pour téléphone, immersif et fascinant.",
+      "image": "requin-baleine-eau-bleue.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 143,
+      "titre": "Forêt de pins enneigée sous la neige tombante",
+      "categorie": "nature",
+      "tags": [
+        "pins",
+        "forêt",
+        "neige",
+        "hiver",
+        "nature",
+        "blanc",
+        "calme"
+      ],
+      "description": "Une forêt de pins enneigée sous la neige tombante, sentier de neige fraîche et lumière hivernale douce. Un fond d'écran gratuit pour téléphone, pur et apaisant.",
+      "image": "foret-pins-enneigee.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 144,
+      "titre": "Bibliothèque ancienne aux rayonnages en bois et lumière dorée",
+      "categorie": "ville",
+      "tags": [
+        "bibliothèque",
+        "livres",
+        "bois",
+        "ancien",
+        "lumière-dorée",
+        "intérieur",
+        "culture"
+      ],
+      "description": "Une bibliothèque ancienne aux rayonnages en bois et livres reliés, lumière dorée à travers les hautes fenêtres. Un fond d'écran gratuit pour téléphone, chaleureux et intemporel.",
+      "image": "bibliotheque-ancienne-bois.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 145,
+      "titre": "Papillon bleu posé sur des brins de lavande",
+      "categorie": "animaux",
+      "tags": [
+        "papillon",
+        "bleu",
+        "lavande",
+        "fleurs",
+        "macro",
+        "printemps",
+        "insecte"
+      ],
+      "description": "Un papillon bleu posé sur des brins de lavande violette, lumière dorée du matin et rosée délicate. Un fond d'écran gratuit pour téléphone, délicat et lumineux.",
+      "image": "papillon-bleu-lavande.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 146,
+      "titre": "Dunes rouges du désert au coucher du soleil",
+      "categorie": "paysages",
+      "tags": [
+        "dunes",
+        "désert",
+        "rouge",
+        "sable",
+        "coucher-de-soleil",
+        "paysage",
+        "voyage"
+      ],
+      "description": "Des dunes rouges du désert au coucher du soleil, crêtes courbes et sable fin aux reflets orange. Un fond d'écran gratuit pour téléphone, grandiose et serein.",
+      "image": "dunes-rouges-desert.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 147,
+      "titre": "Planète Terre vue depuis la Lune",
+      "categorie": "espace",
+      "tags": [
+        "terre",
+        "lune",
+        "espace",
+        "planète",
+        "étoiles",
+        "cosmos",
+        "astronomie"
+      ],
+      "description": "La planète Terre bleue vue depuis la surface grise de la Lune, nuages blancs et étoiles dans l'espace noir. Un fond d'écran gratuit pour téléphone, vertigineux et inspirant.",
+      "image": "terre-vue-depuis-lune.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 148,
+      "titre": "Formes géométriques dorées sur fond noir profond",
+      "categorie": "abstrait",
+      "tags": [
+        "géométrie",
+        "doré",
+        "abstrait",
+        "noir",
+        "métal",
+        "formes",
+        "luxe"
+      ],
+      "description": "Des formes géométriques dorées flottant sur un fond noir profond, sphères et anneaux aux reflets métalliques. Un fond d'écran gratuit pour téléphone, luxueux et minimaliste.",
+      "image": "formes-geometriques-dorees.webp",
+      "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 149,
+      "titre": "Fenêtre ronde minimaliste avec vue sur la mer",
+      "categorie": "minimaliste",
+      "tags": [
+        "fenêtre",
+        "ronde",
+        "mer",
+        "minimaliste",
+        "blanc",
+        "turquoise",
+        "calme"
+      ],
+      "description": "Une fenêtre ronde minimaliste dans un mur blanc avec vue sur la mer turquoise et le ciel doux. Un fond d'écran gratuit pour téléphone, zen et épuré.",
+      "image": "fenetre-ronde-vue-mer.webp",
+      "date_ajout": "2026-11-30",
       "telechargements": 0
     }
   ]
