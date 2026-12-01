@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T05:41:59Z",
+  "updated": "2026-12-01T05:42:26Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -2709,6 +2709,186 @@
       "description": "Une fenêtre ronde minimaliste dans un mur blanc avec vue sur la mer turquoise et le ciel doux. Un fond d'écran gratuit pour téléphone, zen et épuré.",
       "image": "fenetre-ronde-vue-mer.webp",
       "date_ajout": "2026-11-30",
+      "telechargements": 0
+    },
+    {
+      "id": 150,
+      "titre": "Zèbre de plaine en gros plan, rayures noir et blanc",
+      "categorie": "animaux",
+      "tags": [
+        "zèbre",
+        "rayures",
+        "savane",
+        "afrique",
+        "animal",
+        "gros-plan",
+        "sauvage"
+      ],
+      "description": "Un zèbre de plaine en gros plan, rayures noir et blanc nettes et lumière dorée de savane. Un fond d'écran gratuit pour téléphone, sauvage et graphique.",
+      "image": "zebre-plaine-gros-plan.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 151,
+      "titre": "Champ de tulipes multicolores au printemps",
+      "categorie": "nature",
+      "tags": [
+        "tulipes",
+        "fleurs",
+        "printemps",
+        "champ",
+        "couleurs",
+        "nature",
+        "pays-bas"
+      ],
+      "description": "Un champ de tulipes multicolores au printemps, rangées colorées jusqu'à l'horizon sous un ciel bleu. Un fond d'écran gratuit pour téléphone, joyeux et lumineux.",
+      "image": "champ-tulipes-multicolores-printemps.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 152,
+      "titre": "Fjord norvégien entre falaises vertes et eau calme",
+      "categorie": "paysages",
+      "tags": [
+        "fjord",
+        "norvège",
+        "falaises",
+        "eau",
+        "montagnes",
+        "nature",
+        "reflets"
+      ],
+      "description": "Un fjord norvégien entre falaises vertes et eau calme, brume matinale et reflets parfaits. Un fond d'écran gratuit pour téléphone, majestueux et apaisant.",
+      "image": "fjord-norvegien-falaises-vertes.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 153,
+      "titre": "Nuages mammatus dorés au coucher du soleil",
+      "categorie": "ciel",
+      "tags": [
+        "nuages",
+        "mammatus",
+        "ciel",
+        "coucher-de-soleil",
+        "doré",
+        "orage",
+        "spectaculaire"
+      ],
+      "description": "Des nuages mammatus dorés au coucher du soleil, formations en poches illuminées d'orange. Un fond d'écran gratuit pour téléphone, dramatique et spectaculaire.",
+      "image": "nuages-mammatus-dores-coucher-soleil.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 154,
+      "titre": "Planète Neptune bleue et ses tempêtes atmosphériques",
+      "categorie": "espace",
+      "tags": [
+        "neptune",
+        "planète",
+        "espace",
+        "bleu",
+        "tempête",
+        "étoiles",
+        "cosmos"
+      ],
+      "description": "La planète Neptune bleue et ses tempêtes atmosphériques, ovale sombre et cirrus blancs sur fond étoilé. Un fond d'écran gratuit pour téléphone, cosmique et fascinant.",
+      "image": "planete-neptune-bleue-tempetes.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 155,
+      "titre": "Times Square la nuit, enseignes lumineuses et taxis jaunes",
+      "categorie": "ville",
+      "tags": [
+        "times-square",
+        "new-york",
+        "ville",
+        "nuit",
+        "néons",
+        "taxis",
+        "urbain"
+      ],
+      "description": "Times Square la nuit, enseignes lumineuses et taxis jaunes aux reflets sur la chaussée mouillée. Un fond d'écran gratuit pour téléphone, urbain et électrique.",
+      "image": "times-square-nuit-taxis-jaunes.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 156,
+      "titre": "Piscine naturelle turquoise entre rochers volcaniques",
+      "categorie": "eau",
+      "tags": [
+        "piscine-naturelle",
+        "turquoise",
+        "rochers",
+        "eau",
+        "océan",
+        "volcanique",
+        "paradis"
+      ],
+      "description": "Une piscine naturelle turquoise entre rochers volcaniques, eau cristalline sous un soleil éclatant. Un fond d'écran gratuit pour téléphone, paradisiaque et rafraîchissant.",
+      "image": "piscine-naturelle-turquoise-rochers.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 157,
+      "titre": "Fractale géométrique colorée en spirale infinie",
+      "categorie": "abstrait",
+      "tags": [
+        "fractale",
+        "spirale",
+        "géométrique",
+        "abstrait",
+        "couleurs",
+        "art",
+        "infini"
+      ],
+      "description": "Une fractale géométrique colorée en spirale infinie, motifs répétés aux dégradés bleu, violet et or. Un fond d'écran gratuit pour téléphone, hypnotique et artistique.",
+      "image": "fractale-geometrique-spirale-infinie.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 158,
+      "titre": "Succulente verte sur fond blanc minimaliste",
+      "categorie": "minimaliste",
+      "tags": [
+        "succulente",
+        "plante",
+        "minimaliste",
+        "blanc",
+        "vert",
+        "épuré",
+        "douceur"
+      ],
+      "description": "Une succulente verte sur fond blanc minimaliste, lumière douce et ombre délicate. Un fond d'écran gratuit pour téléphone, épuré et apaisant.",
+      "image": "succulente-verte-fond-blanc.webp",
+      "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 159,
+      "titre": "Suricate dressé dans le désert du Kalahari",
+      "categorie": "animaux",
+      "tags": [
+        "suricate",
+        "kalahari",
+        "désert",
+        "afrique",
+        "animal",
+        "sauvage",
+        "adorable"
+      ],
+      "description": "Un suricate dressé dans le désert du Kalahari, posture alerte face à l'horizon dans la lumière du matin. Un fond d'écran gratuit pour téléphone, adorable et sauvage.",
+      "image": "suricate-desert-kalahari.webp",
+      "date_ajout": "2026-12-01",
       "telechargements": 0
     }
   ]
