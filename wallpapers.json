@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T05:42:26Z",
+  "updated": "2026-12-02T05:46:07Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -2889,6 +2889,186 @@
       "description": "Un suricate dressé dans le désert du Kalahari, posture alerte face à l'horizon dans la lumière du matin. Un fond d'écran gratuit pour téléphone, adorable et sauvage.",
       "image": "suricate-desert-kalahari.webp",
       "date_ajout": "2026-12-01",
+      "telechargements": 0
+    },
+    {
+      "id": 160,
+      "titre": "Champ de fleurs sauvages violettes au lever du soleil",
+      "categorie": "nature",
+      "tags": [
+        "fleurs",
+        "sauvages",
+        "violettes",
+        "lever-de-soleil",
+        "champ",
+        "nature",
+        "poétique"
+      ],
+      "description": "Un champ de fleurs sauvages violettes baigné par la lumière dorée du lever du soleil. Un fond d'écran gratuit pour téléphone, poétique et apaisant.",
+      "image": "champ-fleurs-sauvages-violettes.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 161,
+      "titre": "Loutre de rivière jouant dans l'eau claire",
+      "categorie": "animaux",
+      "tags": [
+        "loutre",
+        "rivière",
+        "eau",
+        "animal",
+        "jeu",
+        "nature",
+        "adorable"
+      ],
+      "description": "Une loutre de rivière joue joyeusement dans une eau claire et cristalline. Un fond d'écran gratuit pour téléphone, adorable et rafraîchissant.",
+      "image": "loutre-riviere-eau-claire.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 162,
+      "titre": "Vallée alpine verdoyante entre pics rocheux",
+      "categorie": "paysages",
+      "tags": [
+        "vallée",
+        "alpine",
+        "montagne",
+        "pics",
+        "verdoyant",
+        "paysage",
+        "nature"
+      ],
+      "description": "Une vallée alpine verdoyante encadrée par des pics rocheux majestueux. Un fond d'écran gratuit pour téléphone, grandiose et serein.",
+      "image": "vallee-alpine-pics-rocheux.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 163,
+      "titre": "Nuages irisés colorés dans le ciel d'hiver",
+      "categorie": "ciel",
+      "tags": [
+        "nuages",
+        "irisés",
+        "ciel",
+        "hiver",
+        "pastel",
+        "couleurs",
+        "féerique"
+      ],
+      "description": "Des nuages irisés aux couleurs pastel dans un ciel d'hiver lumineux. Un fond d'écran gratuit pour téléphone, délicat et féerique.",
+      "image": "nuages-irises-ciel-hiver.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 164,
+      "titre": "Rubans de lumière néon abstraits sur fond noir",
+      "categorie": "abstrait",
+      "tags": [
+        "néon",
+        "lumière",
+        "abstrait",
+        "rubans",
+        "noir",
+        "moderne",
+        "hypnotique"
+      ],
+      "description": "Des rubans de lumière néon abstraits qui ondulent sur un fond noir profond. Un fond d'écran gratuit pour téléphone, moderne et hypnotique.",
+      "image": "rubans-lumiere-neon-abstrait.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 165,
+      "titre": "Bol en grès beige et lumière douce minimaliste",
+      "categorie": "minimaliste",
+      "tags": [
+        "bol",
+        "grès",
+        "beige",
+        "minimaliste",
+        "lumière",
+        "zen",
+        "épuré"
+      ],
+      "description": "Un bol en grès beige baigné d'une lumière douce, composition épurée et calme. Un fond d'écran gratuit pour téléphone, zen et élégant.",
+      "image": "bol-gres-beige-lumiere.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 166,
+      "titre": "Nébuleuse de l'Aigle et piliers de création",
+      "categorie": "espace",
+      "tags": [
+        "nébuleuse",
+        "aigle",
+        "espace",
+        "piliers",
+        "étoiles",
+        "cosmos",
+        "majestueux"
+      ],
+      "description": "La nébuleuse de l'Aigle et ses célèbres piliers de création dans l'espace profond. Un fond d'écran gratuit pour téléphone, cosmique et majestueux.",
+      "image": "nebuleuse-aigle-piliers.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 167,
+      "titre": "Ruelle colorée de Burano, maisons vénitiennes",
+      "categorie": "ville",
+      "tags": [
+        "burano",
+        "venise",
+        "ruelle",
+        "coloré",
+        "maisons",
+        "ville",
+        "italie"
+      ],
+      "description": "Une ruelle colorée de Burano bordée de maisons vénitiennes aux façades éclatantes. Un fond d'écran gratuit pour téléphone, joyeux et pittoresque.",
+      "image": "ruelle-coloree-burano.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 168,
+      "titre": "Lac glacé turquoise et bulles de méthane",
+      "categorie": "eau",
+      "tags": [
+        "lac",
+        "glacé",
+        "turquoise",
+        "bulles",
+        "méthane",
+        "glace",
+        "hiver"
+      ],
+      "description": "Un lac glacé turquoise parsemé de bulles de méthane figées dans la glace. Un fond d'écran gratuit pour téléphone, fascinant et cristallin.",
+      "image": "lac-glace-turquoise-bulles.webp",
+      "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 169,
+      "titre": "Faucon pèlerin en piqué au-dessus des falaises",
+      "categorie": "animaux",
+      "tags": [
+        "faucon",
+        "pèlerin",
+        "oiseau",
+        "falaises",
+        "vol",
+        "animal",
+        "spectaculaire"
+      ],
+      "description": "Un faucon pèlerin en piqué vertigineux au-dessus de falaises rocheuses. Un fond d'écran gratuit pour téléphone, puissant et spectaculaire.",
+      "image": "faucon-pelerin-falaises.webp",
+      "date_ajout": "2026-12-02",
       "telechargements": 0
     }
   ]
