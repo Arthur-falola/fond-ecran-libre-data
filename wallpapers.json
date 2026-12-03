@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T05:46:07Z",
+  "updated": "2026-12-03T05:43:10Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -3069,6 +3069,186 @@
       "description": "Un faucon pèlerin en piqué vertigineux au-dessus de falaises rocheuses. Un fond d'écran gratuit pour téléphone, puissant et spectaculaire.",
       "image": "faucon-pelerin-falaises.webp",
       "date_ajout": "2026-12-02",
+      "telechargements": 0
+    },
+    {
+      "id": 170,
+      "titre": "Halo solaire glacé autour du soleil d'hiver",
+      "categorie": "ciel",
+      "tags": [
+        "halo-solaire",
+        "ciel",
+        "hiver",
+        "soleil",
+        "glace",
+        "phénomène",
+        "lumineux"
+      ],
+      "description": "Un halo solaire glacé formant un anneau lumineux parfait autour du soleil dans un ciel d'hiver cristallin. Un fond d'écran gratuit pour téléphone, rare et fascinant.",
+      "image": "halo-solaire-ciel-glace.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 171,
+      "titre": "Léopard des neiges sur un rocher enneigé",
+      "categorie": "animaux",
+      "tags": [
+        "léopard-des-neiges",
+        "neige",
+        "montagne",
+        "félin",
+        "animal",
+        "hiver",
+        "sauvage"
+      ],
+      "description": "Un léopard des neiges au pelage tacheté reposant sur un rocher enneigé, regard calme vers les montagnes. Un fond d'écran gratuit pour téléphone, sauvage et majestueux.",
+      "image": "leopard-des-neiges-rocher.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 172,
+      "titre": "Cénote aux eaux émeraude dans la jungle",
+      "categorie": "eau",
+      "tags": [
+        "cénote",
+        "eau",
+        "émeraude",
+        "jungle",
+        "nature",
+        "baignade",
+        "tropical"
+      ],
+      "description": "Un cénote naturel aux eaux émeraude limpides, entouré de jungle dense et de rayons de soleil. Un fond d'écran gratuit pour téléphone, paradisiaque et rafraîchissant.",
+      "image": "cenote-eaux-emeraude-jungle.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 173,
+      "titre": "Explosion de poudres pigmentaires colorées sur fond noir",
+      "categorie": "abstrait",
+      "tags": [
+        "poudres",
+        "pigments",
+        "couleurs",
+        "explosion",
+        "abstrait",
+        "noir",
+        "artistique"
+      ],
+      "description": "Une explosion de poudres pigmentaires aux couleurs vives figée en plein vol sur un fond noir profond. Un fond d'écran gratuit pour téléphone, artistique et vibrant.",
+      "image": "explosion-poudres-pigmentaires.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 174,
+      "titre": "Racines de mangrove dans l'eau calme au lever du soleil",
+      "categorie": "nature",
+      "tags": [
+        "mangrove",
+        "racines",
+        "lever-du-soleil",
+        "eau",
+        "nature",
+        "reflets",
+        "calme"
+      ],
+      "description": "Les racines entrelacées d'une mangrove reflétées dans une eau calme dorée par le lever du soleil. Un fond d'écran gratuit pour téléphone, paisible et naturel.",
+      "image": "racines-mangrove-lever-soleil.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 175,
+      "titre": "Planète Uranus turquoise et ses anneaux fins",
+      "categorie": "espace",
+      "tags": [
+        "uranus",
+        "planète",
+        "anneaux",
+        "espace",
+        "turquoise",
+        "cosmos",
+        "astronomie"
+      ],
+      "description": "La planète Uranus turquoise inclinée sur le côté, entourée de ses anneaux fins dans le cosmos étoilé. Un fond d'écran gratuit pour téléphone, cosmique et mystérieux.",
+      "image": "planete-uranus-anneaux-fins.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 176,
+      "titre": "Grand-Place médiévale et maisons à colombages au crépuscule",
+      "categorie": "ville",
+      "tags": [
+        "grand-place",
+        "médiéval",
+        "colombages",
+        "ville",
+        "crépuscule",
+        "histoire",
+        "architecture"
+      ],
+      "description": "Une Grand-Place médiévale aux maisons à colombages illuminées au crépuscule, pavés anciens et ciel violet. Un fond d'écran gratuit pour téléphone, historique et chaleureux.",
+      "image": "grand-place-medievale-colombages.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 177,
+      "titre": "Théière en fonte noire et vapeur sur fond crème",
+      "categorie": "minimaliste",
+      "tags": [
+        "théière",
+        "fonte",
+        "thé",
+        "vapeur",
+        "minimaliste",
+        "crème",
+        "zen"
+      ],
+      "description": "Une théière en fonte noire laissant échapper une fine vapeur sur un fond crème épuré, lumière douce. Un fond d'écran gratuit pour téléphone, minimaliste et apaisant.",
+      "image": "theiere-fonte-noire-vapeur.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 178,
+      "titre": "Plage de sable noir volcanique et vagues blanches",
+      "categorie": "paysages",
+      "tags": [
+        "sable-noir",
+        "plage",
+        "volcanique",
+        "vagues",
+        "océan",
+        "islande",
+        "paysage"
+      ],
+      "description": "Une plage de sable noir volcanique bordée de vagues blanches écumantes sous un ciel dramatique. Un fond d'écran gratuit pour téléphone, contrasté et spectaculaire.",
+      "image": "plage-sable-noir-volcanique.webp",
+      "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 179,
+      "titre": "Paresseux accroché à une branche dans la jungle",
+      "categorie": "animaux",
+      "tags": [
+        "paresseux",
+        "jungle",
+        "branche",
+        "animal",
+        "forêt",
+        "doux",
+        "nature"
+      ],
+      "description": "Un paresseux souriant accroché à une branche moussue dans la jungle luxuriante, lumière filtrée entre les feuilles. Un fond d'écran gratuit pour téléphone, doux et attendrissant.",
+      "image": "paresseux-branche-jungle.webp",
+      "date_ajout": "2026-12-03",
       "telechargements": 0
     }
   ]
