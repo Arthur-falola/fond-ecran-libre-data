@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T05:43:10Z",
+  "updated": "2026-12-04T05:40:59Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -3249,6 +3249,186 @@
       "description": "Un paresseux souriant accroché à une branche moussue dans la jungle luxuriante, lumière filtrée entre les feuilles. Un fond d'écran gratuit pour téléphone, doux et attendrissant.",
       "image": "paresseux-branche-jungle.webp",
       "date_ajout": "2026-12-03",
+      "telechargements": 0
+    },
+    {
+      "id": 180,
+      "titre": "Éléphant d'Afrique au lever du soleil dans la savane",
+      "categorie": "animaux",
+      "tags": [
+        "éléphant",
+        "afrique",
+        "savane",
+        "lever-du-soleil",
+        "animal",
+        "safari",
+        "doré"
+      ],
+      "description": "Un éléphant d'Afrique majestueux marchant dans la savane dorée au lever du soleil, acacia en arrière-plan. Un fond d'écran gratuit pour téléphone, sauvage et lumineux.",
+      "image": "elephant-afrique-savane-lever-soleil.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 181,
+      "titre": "Cactus fleuri dans le désert au matin",
+      "categorie": "nature",
+      "tags": [
+        "cactus",
+        "désert",
+        "fleurs",
+        "matin",
+        "nature",
+        "saguaro",
+        "montagnes"
+      ],
+      "description": "Un cactus saguaro fleuri aux fleurs roses dans le désert au matin, montagnes rouges en arrière-plan. Un fond d'écran gratuit pour téléphone, exotique et apaisant.",
+      "image": "cactus-fleuri-desert-matin.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 182,
+      "titre": "Prairie alpine et chalet en bois face aux sommets enneigés",
+      "categorie": "paysages",
+      "tags": [
+        "prairie",
+        "alpine",
+        "chalet",
+        "montagnes",
+        "neige",
+        "paysage",
+        "fleurs"
+      ],
+      "description": "Une prairie alpine fleurie et un chalet en bois face à des sommets enneigés sous une lumière dorée. Un fond d'écran gratuit pour téléphone, serein et majestueux.",
+      "image": "prairie-alpine-chalet-sommets-enneiges.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 183,
+      "titre": "Nuages noctiluques bleus dans le ciel du crépuscule",
+      "categorie": "ciel",
+      "tags": [
+        "nuages",
+        "noctiluques",
+        "ciel",
+        "crépuscule",
+        "bleu",
+        "nuit",
+        "féerique"
+      ],
+      "description": "Des nuages noctiluques bleu électrique ondulant dans le ciel du crépuscule au-dessus d'un paysage sombre. Un fond d'écran gratuit pour téléphone, féerique et mystérieux.",
+      "image": "nuages-noctiluques-ciel-crepuscule.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 184,
+      "titre": "Poussière d'or en suspension dans un rayon de lumière",
+      "categorie": "abstrait",
+      "tags": [
+        "poussière",
+        "or",
+        "lumière",
+        "abstrait",
+        "bokeh",
+        "doré",
+        "noir"
+      ],
+      "description": "Une poussière d'or scintillante en suspension dans un rayon de lumière chaude sur fond noir profond. Un fond d'écran gratuit pour téléphone, élégant et hypnotique.",
+      "image": "poussiere-or-rayon-lumiere.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 185,
+      "titre": "Galets empilés en équilibre sur sable clair",
+      "categorie": "minimaliste",
+      "tags": [
+        "galets",
+        "équilibre",
+        "sable",
+        "zen",
+        "minimaliste",
+        "calme",
+        "matin"
+      ],
+      "description": "Des galets lisses empilés en équilibre sur un sable clair, composition zen dans une lumière douce du matin. Un fond d'écran gratuit pour téléphone, minimaliste et apaisant.",
+      "image": "galets-empiles-equilibre-sable.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 186,
+      "titre": "Nébuleuse d'Orion et ses étoiles naissantes",
+      "categorie": "espace",
+      "tags": [
+        "nébuleuse",
+        "orion",
+        "étoiles",
+        "espace",
+        "cosmos",
+        "astronomie",
+        "galaxie"
+      ],
+      "description": "La nébuleuse d'Orion et ses étoiles naissantes, nuages de gaz turquoise et orangés dans l'espace profond. Un fond d'écran gratuit pour téléphone, cosmique et vertigineux.",
+      "image": "nebuleuse-orion-etoiles-naissantes.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 187,
+      "titre": "Cathédrale gothique sous la neige au crépuscule",
+      "categorie": "ville",
+      "tags": [
+        "cathédrale",
+        "gothique",
+        "neige",
+        "crépuscule",
+        "ville",
+        "architecture",
+        "hiver"
+      ],
+      "description": "Une cathédrale gothique aux flèches élancées sous la neige tombante au crépuscule, vitraux illuminés. Un fond d'écran gratuit pour téléphone, majestueux et hivernal.",
+      "image": "cathedrale-gothique-neige-crepuscule.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 188,
+      "titre": "Banc de sardines formant une spirale sous l'eau",
+      "categorie": "eau",
+      "tags": [
+        "sardines",
+        "banc",
+        "spirale",
+        "océan",
+        "sous-marin",
+        "eau",
+        "poissons"
+      ],
+      "description": "Un banc de sardines formant une spirale tourbillonnante dans l'océan bleu profond, rayons de soleil sous l'eau. Un fond d'écran gratuit pour téléphone, fascinant et immersif.",
+      "image": "banc-sardines-spirale-sous-eau.webp",
+      "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 189,
+      "titre": "Kangourou roux dans le bush australien au crépuscule",
+      "categorie": "animaux",
+      "tags": [
+        "kangourou",
+        "australie",
+        "bush",
+        "crépuscule",
+        "animal",
+        "outback",
+        "roux"
+      ],
+      "description": "Un kangourou roux dressé dans le bush australien au crépuscule, terre rouge et lumière orangée. Un fond d'écran gratuit pour téléphone, sauvage et chaleureux.",
+      "image": "kangourou-roux-bush-australien.webp",
+      "date_ajout": "2026-12-04",
       "telechargements": 0
     }
   ]
