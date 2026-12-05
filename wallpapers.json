@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T05:40:59Z",
+  "updated": "2026-12-05T05:29:32Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -3429,6 +3429,186 @@
       "description": "Un kangourou roux dressé dans le bush australien au crépuscule, terre rouge et lumière orangée. Un fond d'écran gratuit pour téléphone, sauvage et chaleureux.",
       "image": "kangourou-roux-bush-australien.webp",
       "date_ajout": "2026-12-04",
+      "telechargements": 0
+    },
+    {
+      "id": 190,
+      "titre": "Rhinocéros blanc dans la brousse au lever du soleil",
+      "categorie": "animaux",
+      "tags": [
+        "rhinocéros",
+        "brousse",
+        "savane",
+        "lever-soleil",
+        "afrique",
+        "animal",
+        "doré"
+      ],
+      "description": "Un rhinocéros blanc dans la brousse africaine au lever du soleil, lumière dorée rasante et poussière dorée dans l'air. Un fond d'écran gratuit pour téléphone, puissant et majestueux.",
+      "image": "rhinoceros-blanc-brousse-lever-soleil.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 191,
+      "titre": "Glycine violette en fleurs sur une pergola au printemps",
+      "categorie": "nature",
+      "tags": [
+        "glycine",
+        "fleurs",
+        "violet",
+        "pergola",
+        "printemps",
+        "nature",
+        "jardin"
+      ],
+      "description": "Une glycine violette en fleurs tombant en grappes sur une pergola en bois au printemps, lumière douce du matin. Un fond d'écran gratuit pour téléphone, délicat et parfumé.",
+      "image": "glycine-violette-pergola-printemps.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 192,
+      "titre": "Steppe mongole infinie sous un ciel immense au crépuscule",
+      "categorie": "paysages",
+      "tags": [
+        "steppe",
+        "mongolie",
+        "plaine",
+        "crépuscule",
+        "ciel",
+        "paysage",
+        "infini"
+      ],
+      "description": "Une steppe mongole infinie, plaine herbeuse à perte de vue sous un ciel immense au crépuscule violet et orange. Un fond d'écran gratuit pour téléphone, vaste et apaisant.",
+      "image": "steppe-mongole-ciel-crepuscule.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 193,
+      "titre": "Vagues de nuages Kelvin-Helmholtz dans le ciel du soir",
+      "categorie": "ciel",
+      "tags": [
+        "nuages",
+        "kelvin-helmholtz",
+        "vagues",
+        "ciel",
+        "coucher-soleil",
+        "rose",
+        "soir"
+      ],
+      "description": "Des vagues de nuages de Kelvin-Helmholtz déferlant dans le ciel du soir, teintées rose et orange au coucher du soleil. Un fond d'écran gratuit pour téléphone, rare et spectaculaire.",
+      "image": "nuages-kelvin-helmholtz-ciel-soir.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 194,
+      "titre": "Liquide magnétique noir formant des pics en macro",
+      "categorie": "abstrait",
+      "tags": [
+        "ferrofluide",
+        "magnétique",
+        "noir",
+        "macro",
+        "abstrait",
+        "pics",
+        "métallique"
+      ],
+      "description": "Un liquide magnétique noir formant des pics brillants en macro extrême, reflets métalliques sur fond sombre. Un fond d'écran gratuit pour téléphone, hypnotique et futuriste.",
+      "image": "liquide-magnetique-noir-macro.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 195,
+      "titre": "Chaise scandinave en bois clair et ombre douce sur mur blanc",
+      "categorie": "minimaliste",
+      "tags": [
+        "chaise",
+        "scandinave",
+        "bois",
+        "minimaliste",
+        "blanc",
+        "ombre",
+        "design"
+      ],
+      "description": "Une chaise scandinave en bois clair, ombre douce portée sur un mur blanc dans une lumière naturelle épurée. Un fond d'écran gratuit pour téléphone, minimaliste et élégant.",
+      "image": "chaise-scandinave-bois-clair-minimaliste.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 196,
+      "titre": "Planète Vénus et ses nuages sulfuriques vue de l'orbite",
+      "categorie": "espace",
+      "tags": [
+        "vénus",
+        "planète",
+        "espace",
+        "nuages",
+        "sulfurique",
+        "orbite",
+        "cosmos"
+      ],
+      "description": "La planète Vénus vue de l'orbite, nuages sulfuriques jaunes et ocre tourbillonnants sur fond d'espace étoilé. Un fond d'écran gratuit pour téléphone, cosmique et mystérieux.",
+      "image": "planete-venus-nuages-sulfuriques.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 197,
+      "titre": "Skyline de Singapour la nuit, Marina Bay illuminée",
+      "categorie": "ville",
+      "tags": [
+        "singapour",
+        "skyline",
+        "nuit",
+        "marina-bay",
+        "ville",
+        "reflets",
+        "gratte-ciel"
+      ],
+      "description": "La skyline de Singapour la nuit, Marina Bay illuminée et reflets dorés des gratte-ciel dans l'eau calme. Un fond d'écran gratuit pour téléphone, urbain et lumineux.",
+      "image": "skyline-singapour-nuit-marina-bay.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 198,
+      "titre": "Marée basse et reflets dorés sur une plage de sable humide",
+      "categorie": "eau",
+      "tags": [
+        "marée",
+        "plage",
+        "sable",
+        "reflets",
+        "doré",
+        "coucher-soleil",
+        "mer"
+      ],
+      "description": "Une marée basse sur une plage de sable humide, reflets dorés du coucher de soleil comme un miroir sur le sable. Un fond d'écran gratuit pour téléphone, doré et serein.",
+      "image": "maree-basse-reflets-dores-plage.webp",
+      "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 199,
+      "titre": "Orang-outan dans la canopée de Bornéo au matin",
+      "categorie": "animaux",
+      "tags": [
+        "orang-outan",
+        "bornéo",
+        "forêt",
+        "canopée",
+        "animal",
+        "roux",
+        "jungle"
+      ],
+      "description": "Un orang-outan roux dans la canopée de la forêt de Bornéo au matin, lumière filtrée entre les feuilles. Un fond d'écran gratuit pour téléphone, tendre et sauvage.",
+      "image": "orang-outan-canopee-borneo.webp",
+      "date_ajout": "2026-12-05",
       "telechargements": 0
     }
   ]
