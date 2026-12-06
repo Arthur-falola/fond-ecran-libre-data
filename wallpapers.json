@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T05:29:32Z",
+  "updated": "2026-12-06T05:41:34Z",
   "site": "https://fondsecranlibre.free.je",
   "images_base_url": "https://arthur-falola.github.io/fond-ecran-libre-data/images/",
   "collections": [
@@ -3609,6 +3609,186 @@
       "description": "Un orang-outan roux dans la canopée de la forêt de Bornéo au matin, lumière filtrée entre les feuilles. Un fond d'écran gratuit pour téléphone, tendre et sauvage.",
       "image": "orang-outan-canopee-borneo.webp",
       "date_ajout": "2026-12-05",
+      "telechargements": 0
+    },
+    {
+      "id": 200,
+      "titre": "Baobab majestueux dans la savane au crépuscule rougeoyant",
+      "categorie": "nature",
+      "tags": [
+        "baobab",
+        "savane",
+        "crépuscule",
+        "afrique",
+        "arbre",
+        "nature",
+        "coucher-soleil"
+      ],
+      "description": "Un baobab majestueux aux branches massives dans la savane africaine au crépuscule rougeoyant, herbes dorées et ciel orange. Un fond d'écran gratuit pour téléphone, puissant et dépaysant.",
+      "image": "baobab-savane-crepuscule.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 201,
+      "titre": "Lynx boréal aux yeux dorés dans la forêt de pins",
+      "categorie": "animaux",
+      "tags": [
+        "lynx",
+        "boréal",
+        "forêt",
+        "pins",
+        "animal",
+        "sauvage",
+        "yeux-dorés"
+      ],
+      "description": "Un lynx boréal aux yeux dorés perçants et oreilles à pinceaux noirs dans une forêt de pins, pelage tacheté détaillé. Un fond d'écran gratuit pour téléphone, sauvage et captivant.",
+      "image": "lynx-boreal-foret-pins.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 202,
+      "titre": "Gorges du Verdon, rivière turquoise entre falaises calcaires",
+      "categorie": "paysages",
+      "tags": [
+        "verdon",
+        "gorges",
+        "rivière",
+        "turquoise",
+        "falaises",
+        "paysage",
+        "france"
+      ],
+      "description": "Les Gorges du Verdon avec une rivière turquoise émeraude serpentant entre de hautes falaises calcaires blanches. Un fond d'écran gratuit pour téléphone, vertigineux et lumineux.",
+      "image": "gorges-verdon-riviere-turquoise.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 203,
+      "titre": "Mer de nuages au lever du soleil depuis un sommet alpin",
+      "categorie": "ciel",
+      "tags": [
+        "nuages",
+        "lever-soleil",
+        "alpin",
+        "montagne",
+        "ciel",
+        "rose",
+        "sommet"
+      ],
+      "description": "Une mer de nuages cotonneuse au lever du soleil vue depuis un sommet alpin rocheux, ciel rose et doré. Un fond d'écran gratuit pour téléphone, aérien et apaisant.",
+      "image": "mer-nuages-lever-soleil-alpin.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 204,
+      "titre": "Dunes abstraites de poudre métallique cuivrée en macro",
+      "categorie": "abstrait",
+      "tags": [
+        "abstrait",
+        "cuivre",
+        "poudre",
+        "métallique",
+        "dunes",
+        "macro",
+        "doré"
+      ],
+      "description": "Des dunes abstraites formées de poudre métallique cuivrée scintillante en macro, ondulations élégantes et reflets dorés. Un fond d'écran gratuit pour téléphone, raffiné et hypnotique.",
+      "image": "dunes-poudre-metallique-cuivree.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 205,
+      "titre": "Branche d'eucalyptus dans un vase en verre sur fond crème minimaliste",
+      "categorie": "minimaliste",
+      "tags": [
+        "eucalyptus",
+        "vase",
+        "verre",
+        "minimaliste",
+        "crème",
+        "zen",
+        "plante"
+      ],
+      "description": "Une branche d'eucalyptus aux feuilles rondes vert sauge dans un vase en verre transparent sur fond crème minimaliste. Un fond d'écran gratuit pour téléphone, épuré et zen.",
+      "image": "branche-eucalyptus-vase-verre.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 206,
+      "titre": "Nébuleuse du Crabe aux filaments colorés dans l'espace profond",
+      "categorie": "espace",
+      "tags": [
+        "nébuleuse",
+        "crabe",
+        "espace",
+        "étoiles",
+        "cosmos",
+        "filaments",
+        "astronomie"
+      ],
+      "description": "La Nébuleuse du Crabe avec ses filaments colorés oranges, bleus et roses en expansion dans l'espace profond. Un fond d'écran gratuit pour téléphone, cosmique et fascinant.",
+      "image": "nebuleuse-crabe-filaments.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 207,
+      "titre": "Pont Charles à Prague dans la brume dorée du matin",
+      "categorie": "ville",
+      "tags": [
+        "prague",
+        "pont-charles",
+        "brume",
+        "matin",
+        "ville",
+        "architecture",
+        "europe"
+      ],
+      "description": "Le Pont Charles à Prague avec ses statues baroques dans la brume dorée du matin, la Vltava calme en dessous. Un fond d'écran gratuit pour téléphone, historique et romantique.",
+      "image": "pont-charles-prague-matin.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 208,
+      "titre": "Lagon bioluminescent la nuit, plancton bleu électrique",
+      "categorie": "eau",
+      "tags": [
+        "lagon",
+        "bioluminescent",
+        "nuit",
+        "plancton",
+        "bleu",
+        "mer",
+        "magique"
+      ],
+      "description": "Un lagon bioluminescent la nuit avec du plancton bleu électrique luminescent dans l'eau sombre, vagues scintillantes. Un fond d'écran gratuit pour téléphone, magique et féerique.",
+      "image": "lagon-bioluminescent-nuit.webp",
+      "date_ajout": "2026-12-06",
+      "telechargements": 0
+    },
+    {
+      "id": 209,
+      "titre": "Renne dans la toundra arctique sous un ciel rosé",
+      "categorie": "animaux",
+      "tags": [
+        "renne",
+        "toundra",
+        "arctique",
+        "animal",
+        "nordique",
+        "crépuscule",
+        "bois"
+      ],
+      "description": "Un renne aux grands bois dans la toundra arctique sous un ciel rosé du crépuscule, lichens et herbes basses. Un fond d'écran gratuit pour téléphone, nordique et paisible.",
+      "image": "renne-toundra-arctique.webp",
+      "date_ajout": "2026-12-06",
       "telechargements": 0
     }
   ]
